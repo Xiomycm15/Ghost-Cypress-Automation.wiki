@@ -1,1 +1,5 @@
-Welcome to the Ghost-Cypress-Automation wiki!
+# Cypress
+## Pros
+* Pro 1
+## Contras
+* Contra 1
